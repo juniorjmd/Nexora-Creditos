@@ -1,0 +1,15 @@
+# Mantener en el repo solo el proyecto implementado
+*
+!/.gitignore
+!/README.md
+!/backend/
+!/backend/**
+!/frontend/
+!/frontend/**
+!/docs/
+!/docs/**
+
+# Bases y referencias del proyecto que no se deben respaldar
+/backend-base/
+/SaaS Fintech Loan Management Interface/
+/SaaS Fintech Loan Management Interface.zip
